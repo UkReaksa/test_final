@@ -46,7 +46,7 @@
         <table class="min-w-full border text-left bg-white">
           <thead class="bg-gray-200">
             <tr>
-              <th class="px-4 py-2">Name</th>
+              <th class="px-4 py-2">Name_page dashbord</th>
               <th class="px-4 py-2">Email</th>
             </tr>
           </thead>
