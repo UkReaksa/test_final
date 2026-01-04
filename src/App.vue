@@ -3,7 +3,7 @@
     <!-- Sidebar -->
     <aside class="w-64 bg-gray-800 text-white flex flex-col">
       <div class="p-4 text-xl font-bold border-b border-gray-700">
-        Admin Panel
+        Admin Panel1
       </div>
 
       <nav class="flex-1 mt-4 space-y-2">
